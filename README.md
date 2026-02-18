@@ -181,4 +181,4 @@ This project shows that with Spring:
 - You **specify** which one (via `@Qualifier`)
 - Spring **does the wiring** for you
 
-This is the foundation of building large, maintainable Spring applications.
+This is the foundation of building large, maintainable Spring applications
